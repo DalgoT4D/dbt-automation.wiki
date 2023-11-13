@@ -1,1 +1,9 @@
-Welcome to the dbt-automation wiki!
+`dbt-automation` consists of a Python library and a set of command-line scripts which generate `dbt` models.
+
+The actual work is done by individual operations, which can be chained into workflows.
+
+Operations will be turned into dbt models. None of these operations will actually modify the target warehouse, for this to happen the user will need to run `dbt run` on the generated models.
+
+Since this library is being written with Dalgo in mind, we have special operations which operate on Airbyte's output tables - both raw as well as normalized.
+
+The library is also being written with the view of being integrated into the Dalgo UI.
