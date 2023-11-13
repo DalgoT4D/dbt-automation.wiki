@@ -7,7 +7,7 @@ An operation generates a dbt model from a user-specified configuration. A config
 
 Current operations include:
 
-1. flattenairbyte
+1. [flattenairbyte](https://github.com/DalgoT4D/dbt-automation/wiki/flattenairbyte)
 2. flattenjson
 3. syncsources
 4. castdatatypes
