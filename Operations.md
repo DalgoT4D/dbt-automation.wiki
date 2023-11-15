@@ -10,10 +10,10 @@ Current operations include:
 1. [flattenairbyte](https://github.com/DalgoT4D/dbt-automation/wiki/flattenairbyte)
 2. [flattenjson](https://github.com/DalgoT4D/dbt-automation/wiki/flattenjson)
 3. syncsources
-4. castdatatypes
+4. [castdatatypes](https://github.com/DalgoT4D/dbt-automation/wiki/castdatatypes)
 5. [dropcolumns](https://github.com/DalgoT4D/dbt-automation/wiki/dropcolumns)
 6. [renamecolumns](https://github.com/DalgoT4D/dbt-automation/wiki/renamecolumns)
-7. coalescecolumns
+7. [coalescecolumns](https://github.com/DalgoT4D/dbt-automation/wiki/coalescecolumns)
 8. concat
 9. arithmetic
 10. regexextraction
