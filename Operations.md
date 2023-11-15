@@ -14,7 +14,7 @@ Current operations include:
 5. [dropcolumns](https://github.com/DalgoT4D/dbt-automation/wiki/dropcolumns)
 6. [renamecolumns](https://github.com/DalgoT4D/dbt-automation/wiki/renamecolumns)
 7. [coalescecolumns](https://github.com/DalgoT4D/dbt-automation/wiki/coalescecolumns)
-8. concat
+8. [concat](https://github.com/DalgoT4D/dbt-automation/wiki/concat)
 9. arithmetic
-10. regexextraction
+10. [regexextraction](https://github.com/DalgoT4D/dbt-automation/wiki/regexextraction)
 
