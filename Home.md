@@ -7,3 +7,5 @@ Operations will be turned into dbt models. None of these operations will actuall
 Since this library is being written with Dalgo in mind, we have special operations which operate on Airbyte's output tables - both raw as well as normalized.
 
 The library is also being written with the view of being integrated into the Dalgo UI.
+
+If this is your first visit, start here: [Operations](https://github.com/DalgoT4D/dbt-automation/wiki/Operations)
