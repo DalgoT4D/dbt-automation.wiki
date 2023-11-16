@@ -5,6 +5,21 @@ An operation generates a dbt model from a user-specified configuration. A config
 - the names in the warehouse of the source table and its schema / dataset / namespace
 - other parameters specific to the operation
 
+The general format of the configuration YAML can be found [here](https://github.com/DalgoT4D/dbt-automation/blob/main/scripts/operations.yaml.template). Broadly, it looks like this:
+
+```
+version: 1
+description: "A description of this workflow"
+warehouse: <bigquery or postgres>
+operations:
+    - type: <name of operation>
+      config:
+         <operation-specific dictionary>
+    - type: <name of operation>
+      config:
+         <operation-specific dictionary>
+```
+
 Current operations include:
 
 1. [flattenairbyte](https://github.com/DalgoT4D/dbt-automation/wiki/flattenairbyte)
